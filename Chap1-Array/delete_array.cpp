@@ -3,7 +3,7 @@
 using namespace std;
 
 class Array {
-    int a[MAX], size;
+    int a[MAX], size,d;
 public:
     Array() {
         cout << "Enter the size of array" << endl;
